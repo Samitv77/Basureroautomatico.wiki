@@ -3,5 +3,7 @@
 Integrantes: Samuel Tovar Vasquez, Reinaldo Andrés Barbosa Contreras y Kevin Daniel Cortes Rodriguez.
 
 Agradecimientos: Agradecemos a nuestro Profesor Johnny Cubides por su paciencia y formación en el proceso del proyecto, fue de gran ayuda y vital para nuestro aprendizaje
-![BA Encuentro Ingenia Futuro 2023-2S](https://github.com/Samitv77/Basureroautomatico/assets/146904463/9b54e29a-905e-4e64-b4ab-d338555dde9e)
+
+Imagen del Poster
+
  
