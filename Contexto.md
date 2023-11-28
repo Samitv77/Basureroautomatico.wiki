@@ -9,7 +9,7 @@ En este contexto surge la propuesta de desarrollar un contenedor de residuos aut
 
 Desarrollar e implementar un sistema automatizado de gestión de residuos mediante un contenedor de basura con tecnología ESP32 que optimice la recolección de residuos en áreas públicas, aumentando la eficiencia operativa y ayudando a reducir la contaminación ambiental.
 
-##**Objetivos específicos:**
+## **Objetivos específicos:**
 
 * Diseñar y crear un prototipo de un bote de basura automático que pueda detectar con precisión su nivel de llenado mediante sensores integrados.
 
