@@ -1,4 +1,4 @@
-## **PROBLEMATICA**
+## **Problemática**
 Hoy en día, la gestión de residuos en lugares públicos plantea serios desafíos que van más allá de la simple recogida y eliminación de residuos. En muchas áreas urbanas y espacios concurridos, la acumulación de desechos se ha convertido en un problema crítico que afecta no solo la estética de los lugares, sino también la salud pública y los impactos ambientales. La recogida manual tradicional no sólo es ineficiente, sino que también implica una distribución desigual de los recursos humanos, ya que algunos contenedores pueden llenarse más rápido que otros.
 
 Este escenario crea una necesidad urgente de una solución innovadora para gestionar los residuos de manera eficiente, sostenible y tecnológica. La falta de sistemas automatizados de recogida y eliminación de residuos contribuye a la contaminación ambiental y la congestión en los lugares públicos.
