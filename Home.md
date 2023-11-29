@@ -3,7 +3,9 @@
 ![BA Encuentro Ingenia Futuro 2023-2S](https://github.com/Samitv77/Basureroautomatico/assets/146904463/fb1b28d8-96ce-4bc7-b5de-97c294b07100)
 
 ## Integrantes: 
-Samuel Tovar Vasquez, Reinaldo Andrés Barbosa Contreras y Kevin Daniel Cortes Rodriguez.
+Samuel Tovar Vasquez - TI:1011091832
+Reinaldo Andrés Barbosa Contreras - CC:
+Kevin Daniel Cortes Rodriguez - CC:
 
 ## Agradecimientos:
  Agradecemos a nuestro Profesor Johnny Cubides por su paciencia y formación en el proceso del proyecto, fue de gran ayuda y vital para nuestro aprendizaje
