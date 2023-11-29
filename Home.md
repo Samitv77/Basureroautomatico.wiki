@@ -5,7 +5,7 @@
 ## Integrantes: 
 Samuel Tovar Vasquez - TI:1011091832
 Reinaldo Andrés Barbosa Contreras - CC:
-Kevin Daniel Cortes Rodriguez - CC:
+Kevin Daniel Cortes Rodriguez - CC:1193519324
 
 ## Agradecimientos:
  Agradecemos a nuestro Profesor Johnny Cubides por su paciencia y formación en el proceso del proyecto, fue de gran ayuda y vital para nuestro aprendizaje
