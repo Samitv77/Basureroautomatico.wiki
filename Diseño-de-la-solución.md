@@ -49,5 +49,7 @@ El proyecto no solo  propone una solución eficiente para el manejo de residuos 
 
 6.	Desarrollo de Aplicaciones Móviles: Actualmente el basurero no cuenta con una aplicación que pueda servir para monitorear su estado. Para solucionar esto se puede desarrollar aplicaciones móviles complementarias que permitan a los usuarios monitorear y gestionar el cubo de basura de manera remota, así como recibir notificaciones y estadísticas sobre su uso.
 
+Estas recomendaciones abordan diferentes aspectos del proyecto, las cuales podrían proporcionar una dirección valiosa para futuros desarrollos y mejoras
+
 ## Referentes
 
