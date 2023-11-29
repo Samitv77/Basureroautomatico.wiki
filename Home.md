@@ -1,5 +1,7 @@
 ¡Sean Bienvenidos al proceso y detalle de la elaboración del basurero automático! Proyecto final asignatura de Taller de Electrónica 2023-2 Universidad Nacional de Colombia
 
+![BA Encuentro Ingenia Futuro 2023-2S](https://github.com/Samitv77/Basureroautomatico/assets/146904463/fb1b28d8-96ce-4bc7-b5de-97c294b07100)
+
 ## Integrantes: 
 Samuel Tovar Vasquez, Reinaldo Andrés Barbosa Contreras y Kevin Daniel Cortes Rodriguez.
 
@@ -17,7 +19,7 @@ Elegir el ESP32 como plataforma central proporciona versatilidad y programabilid
 Este cubo de basura automático no sólo mejora la eficiencia en la gestión de residuos, sino que también contribuye a un entorno urbano más limpio y sostenible. Con la tecnología ESP32, el proyecto pretende ser una solución innovadora y asequible a los desafíos actuales de gestión de residuos en espacios públicos.
  
 
-![BA Encuentro Ingenia Futuro 2023-2S](https://github.com/Samitv77/Basureroautomatico/assets/146904463/fb1b28d8-96ce-4bc7-b5de-97c294b07100)
+
 
 
  
