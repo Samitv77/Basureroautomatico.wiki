@@ -26,6 +26,7 @@ Puede subir información sobre el proceso de integración y de ensamble de cada 
 ## Vídeo del proyecto:
 ## Conclusiones
 La creación de basureros automáticos representa un avance significativo al momento de general responsabilidad con el medio ambiente .
+
 Este proyecto tiene varios puntos a favor:
 1.	La introducción de un sistema automatizado de gestión de residuos: aborda directamente la problemática de la acumulación descontrolada. Al incorporar el sensor ultrasónico y el servomotor, se logra una recolección más precisa y oportuna, evitando desbordamientos y ayudando a la preservación del entorno.
 
