@@ -34,11 +34,9 @@ En la siguiente imagen pueden observar la PCB Soldada
 
 ![WhatsApp Image 2023-12-01 at 12 54 38 AM (1)](https://github.com/Samitv77/Basureroautomatico/assets/146904463/8c5ffe5d-e0cd-4fbb-837a-66be928a9ce1)
 
-
-En la siguiente imagen pueden observar la PCB con los componentes soldados
-
-![WhatsApp Image 2023-12-01 at 12 54 38 AM](https://github.com/Samitv77/Basureroautomatico/assets/146904463/5385ed46-9826-4370-ae7c-c42c4040fb28)
-
 En la siguiente imagen la PCB con los sensores, actuadores y demás componentes interconectados
 
+![WhatsApp Image 2023-12-01 at 12 59 32 AM](https://github.com/Samitv77/Basureroautomatico/assets/146904463/3977dd04-204a-4751-8eb6-2c2279f097d6)
+
+![WhatsApp Image 2023-12-01 at 12 59 32 AM (1)](https://github.com/Samitv77/Basureroautomatico/assets/146904463/4204f1d2-78c7-4194-93e8-d90c0487b48f)
 
