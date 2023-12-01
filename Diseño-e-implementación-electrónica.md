@@ -26,13 +26,18 @@ Podemos ver el diseño 3D de la PCB con cada uno de los componentes.
 
 En la siguiente imagen podemos observa la PCB fabricada e impresa 
 
-![WhatsApp Image 2023-11-28 at 3 14 57 PM](https://github.com/Samitv77/Basureroautomatico/assets/146904463/cfd9b988-1bda-4e97-a4d5-d25b15bb6a49)
 ![WhatsApp Image 2023-11-28 at 4 58 50 PM](https://github.com/Samitv77/Basureroautomatico/assets/146904463/41c565e4-52e4-4740-8338-16d236ce2879)
+
+![WhatsApp Image 2023-11-28 at 3 14 57 PM](https://github.com/Samitv77/Basureroautomatico/assets/146904463/cfd9b988-1bda-4e97-a4d5-d25b15bb6a49)
+
+En la siguiente imagen pueden observar la PCB Soldada
+
+![WhatsApp Image 2023-12-01 at 12 54 38 AM (1)](https://github.com/Samitv77/Basureroautomatico/assets/146904463/8c5ffe5d-e0cd-4fbb-837a-66be928a9ce1)
 
 
 En la siguiente imagen pueden observar la PCB con los componentes soldados
 
-
+![WhatsApp Image 2023-12-01 at 12 54 38 AM](https://github.com/Samitv77/Basureroautomatico/assets/146904463/5385ed46-9826-4370-ae7c-c42c4040fb28)
 
 En la siguiente imagen la PCB con los sensores, actuadores y demás componentes interconectados
 
