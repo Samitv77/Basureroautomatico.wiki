@@ -1,3 +1,2 @@
-## **Problemática**
-Diseño
-Evidencias de implementación
+## **Diseño**
+## **Evidencias de implementación**
