@@ -105,7 +105,3 @@ while True:
         set_servo_angle(0)
         time.sleep_ms(200)
  ``````````````````````````````````````````````````````````````
-
-## **Diagramas o código explicado sobre el cómo interactúa con otras interfaces**
-
-## **Otros códigos y plataformas usadas**
