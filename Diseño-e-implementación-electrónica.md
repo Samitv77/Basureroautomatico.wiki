@@ -18,9 +18,22 @@ Tercero, Hubieron varios errores por la colocación de Pines y ajustes en cuanto
 ![Captura de pantalla 2023-11-28 221314](https://github.com/Samitv77/Basureroautomatico/assets/146904463/48d71aaf-37e5-4a99-8b7c-4999cd7c945b)
 
 ## **Diseño 3D de la PCB kicad**
-Podemos ver el diseño 3D de la PCB con cada uno de los componentes y el nombre de la materia en el medio de esta
+Podemos ver el diseño 3D de la PCB con cada uno de los componentes.
 
 ![Captura de pantalla 2023-11-28 222827](https://github.com/Samitv77/Basureroautomatico/assets/146904463/98f46a18-ab37-445e-8be6-d2bad78a6f7e)
 
 ![Captura de pantalla 2023-11-28 222856](https://github.com/Samitv77/Basureroautomatico/assets/146904463/962ba898-78cc-418b-b076-8f338e1578d6)
+
+En la siguiente imagen podemos observa la PCB fabricada e impresa 
+
+![WhatsApp Image 2023-11-28 at 3 14 57 PM](https://github.com/Samitv77/Basureroautomatico/assets/146904463/cfd9b988-1bda-4e97-a4d5-d25b15bb6a49)
+![WhatsApp Image 2023-11-28 at 4 58 50 PM](https://github.com/Samitv77/Basureroautomatico/assets/146904463/41c565e4-52e4-4740-8338-16d236ce2879)
+
+
+En la siguiente imagen pueden observar la PCB con los componentes soldados
+
+
+
+En la siguiente imagen la PCB con los sensores, actuadores y demás componentes interconectados
+
 
