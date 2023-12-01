@@ -25,5 +25,10 @@ La naturaleza versátil del cartón permite realizar personalizaciones fácilmen
 
 ## **Evidencias de implementación**
 
+Implementación de Caja en Prototipo
+
 ![WhatsApp Image 2023-11-29 at 11 29 23 AM](https://github.com/Samitv77/Basureroautomatico/assets/146904463/77aa7b64-9c10-4687-b032-335497a32b2e)
+
+Caja Sin el Prototipo
+
 ![WhatsApp Image 2023-11-29 at 11 29 25 AM](https://github.com/Samitv77/Basureroautomatico/assets/146904463/8adb61d9-797b-40fa-97d6-82c27f195dc9)
