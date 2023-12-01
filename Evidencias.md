@@ -1,6 +1,6 @@
 
 
-# **Ensamble de la PCB, Errores de impresión PCB **
+# Ensamble de la PCB, Errores de impresión PCB **
 
 En el instante de la creación del diseño como en la impresión de la misma, sabíamos que era necesario sobreconectar un cable de un pin hacia otro, de manera que no pudimos diseñar la PCB con estos pines conectados, ya que si conectábamos estos tocaba sobre conectar otros pines, decidimos que la mejor solución era esa. En las siguiente imagen esta la evidencia en donde vemos los dos pines que no están conectados en el diseño.
 
