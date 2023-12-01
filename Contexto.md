@@ -23,7 +23,7 @@ Desarrollar e implementar un sistema automatizado de gestión de residuos median
 
 * Analizar el impacto ambiental del sistema reduciendo la exposición a residuos al aire libre y minimizando la contaminación en áreas públicas.
 
-## ** Alcance**
+## **Alcance**
 
 Como parte de la mejora de la gestión de residuos en entornos públicos, este proyecto tiene como objetivo desarrollar un bote de basura automático integrando la tecnología ESP32. El alcance cubre varios aspectos desde el diseño hasta la validación del prototipo, pero con ciertas limitaciones y exclusiones.
 
