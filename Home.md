@@ -2,6 +2,8 @@
 
 ![BA Encuentro Ingenia Futuro 2023-2S](https://github.com/Samitv77/Basureroautomatico/assets/146904463/fb1b28d8-96ce-4bc7-b5de-97c294b07100)
 
+### Basurero Automático
+
 ## Integrantes: 
 Samuel Tovar Vasquez - TI:1011091832
 Reinaldo Andrés Barbosa Contreras - CC:
