@@ -7,7 +7,7 @@
 
 ## Integrantes: 
 Samuel Tovar Vasquez - TI:1011091832
-Reinaldo Andrés Barbosa Contreras - CC:
+Reinaldo Andrés Barbosa Contreras - CC: 1116774301
 Kevin Daniel Cortes Rodriguez - CC:1193519324
 
 ## Agradecimientos:
