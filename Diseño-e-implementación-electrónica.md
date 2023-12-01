@@ -13,7 +13,7 @@ Segundo, empezamos con la esquematización del dispositivo a través de KICAD, e
 ![Captura de pantalla 2023-11-28 221238](https://github.com/Samitv77/Basureroautomatico/assets/146904463/7ca87c2d-9ebc-475b-9207-79b844901a4e)
 
 ## **Diseño de PCB en KiCad**
-Tercero, Hubieron varios errores por la colocación de Pines y ajustes en cuanto a las medidas para evitar canales superpuestos, este fue el resultado de hacer el ruteo correspondiente de la PCB, cabe aclarar que al final nos toco colocar un cable que conectara dos pines.
+Tercero, hubieron varios errores por la colocación de Pines y ajustes en cuanto a las medidas para evitar canales superpuestos, este fue el resultado de hacer el ruteo correspondiente de la PCB, cabe aclarar que al final nos toco colocar un cable que conectara dos pines.
 
 ![Captura de pantalla 2023-11-28 221314](https://github.com/Samitv77/Basureroautomatico/assets/146904463/48d71aaf-37e5-4a99-8b7c-4999cd7c945b)
 
