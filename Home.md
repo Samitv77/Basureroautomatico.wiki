@@ -22,7 +22,10 @@ El principal objetivo de este proyecto es optimizar la recogida de residuos en l
 Elegir el ESP32 como plataforma central proporciona versatilidad y programabilidad, lo que permite una interacción perfecta entre los componentes del sistema. El desarrollo del código se realizará utilizando Thonny IDE y MicroPython, lo que proporcionará una implementación flexible y funcional.
 
 Este cubo de basura automático no sólo mejora la eficiencia en la gestión de residuos, sino que también contribuye a un entorno urbano más limpio y sostenible. Con la tecnología ESP32, el proyecto pretende ser una solución innovadora y asequible a los desafíos actuales de gestión de residuos en espacios públicos.
- 
+
+## Video Explicación 
+
+https://drive.google.com/file/d/1HrGsBpD8NjmEvZnsRTFqHkWAfQcGnWbm/view?usp=drive_link
 
 
 
